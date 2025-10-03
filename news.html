@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MoonFacts — Новини</title>
+
+  <!-- Tailwind використовується ТІЛЬКИ у лівій навігації -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Твій файл стилів сітки/кольорів -->
+  <link rel="stylesheet" href="./styels.css">
+</head>
+<body>
+  <div class="layout">
+
+    <!-- 1: шапка -->
+    <header class="top">
+      <p>PRICE ADVISOR</p>
+      <span><strong>CryptoFacts</strong> — огляди ринку та технологій</span>
+    </header>
+
+    <!-- 2: ліва навігація (Tailwind дозволено) -->
+    <aside class="left navigation">
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Головна</a></li>
+          <li><a class="nav-link" href="about.html">Про сайт</a></li>
+          <li><a class="nav-link" href="gallery.html">Галерея</a></li>
+          <li><a class="nav-link" aria-current="page" href="news.html">Новини</a></li>
+          <li><a class="nav-link" href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- 3: центр — новини як <ol><li> -->
+    <main class="center news-main">
+      <h1>Оновлення ринку криптовалют</h1>
+      <p>Стислий дайджест подій: релізи протоколів, он-чейн метрики, інфраструктурні зміни та тренди ліквідності.</p>
+
+      <ol style="margin: 12px 0 0 1.1rem;">
+        <li>
+          <h2 style="margin:0;">Bitcoin: хешрейт оновив локальний максимум</h2>
+          <p style="margin:.25rem 0 .75rem 0; color:#374151;">
+            Дата: 2025-08-12 • Зростання хешрейту свідчить про підвищення безпеки мережі; комісії залишаються помірними.
+          </p>
+        </li>
+        <li>
+          <h2 style="margin:0;">Ethereum: оновлення клієнтів і зниження газу в пікові години</h2>
+          <p style="margin:.25rem 0 .75rem 0; color:#374151;">
+            Дата: 2025-07-30 • Оптимізації в клієнтах та L2-активність сприяли зменшенню середніх витрат на транзакції.
+          </p>
+        </li>
+        <li>
+          <h2 style="margin:0;">Solana: зростання TPS на фоні нових дApp</h2>
+          <p style="margin:.25rem 0 .75rem 0; color:#374151;">
+            Дата: 2025-06-18 • Поява високонавантажених застосунків збільшила пропускну здатність і обсяги торгів у мережі.
+          </p>
+        </li>
+        <li>
+          <h2 style="margin:0;">DeFi: TVL відновлюється на ключових мережах</h2>
+          <p style="margin:.25rem 0 .75rem 0; color:#374151;">
+            Дата: 2025-05-03 • Протоколи лендингу й децентралізовані біржі демонструють приріст ліквідності.
+          </p>
+        </li>
+        <li>
+          <h2 style="margin:0;">Безпека: поради з управління ключами</h2>
+          <p style="margin:.25rem 0 .75rem 0; color:#374151;">
+            Дата: 2025-03-27 • Короткий гайд з практик безпеки для інвесторів-початківців.
+          </p>
+          <ol style="margin:.25rem 0 0 1.1rem;">
+            <li>Використовуйте некастодіальні або апаратні гаманці.</li>
+            <li>Seed-фразу зберігайте офлайн і робіть резервну копію.</li>
+            <li>Проводьте тестові перекази на невеликі суми.</li>
+          </ol>
+        </li>
+      </ol>
+    </main>
+
+    <!-- 4: права колонка -->
+    <aside class="right">
+      <div>
+        <h3>План розділів</h3>
+        <ol>
+          <li>Bitcoin та он-чейн метрики</li>
+          <li>Ethereum, L2 і газ</li>
+          <li>Альткоїни: Solana, BNB, інші</li>
+          <li>DeFi: DEX, лендинг, деривативи</li>
+        </ol>
+
+        <hr>
+
+        <h3>Нагадування</h3>
+        <p>До кожної новини можна додати графік чи інфографіку у розділі «Галерея» та посилатися на нього звідси.</p>
+      </div>
+    </aside>
+
+    <!-- 5: нижній центральний блок -->
+    <section class="bar5">
+      <div>
+        <strong>Підписка на дайджест:</strong> щотижневі оновлення ринку, DeFi та безпеки у вашій скриньці.
+      </div>
+    </section>
+
+    <!-- 6: футер -->
+    <footer class="bottom">
+      <p>Free Signals • DYOR</p>
+      <span>© CryptoFacts</span>
+    </footer>
+
+  </div>
+</body>
+</html>

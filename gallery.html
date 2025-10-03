@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Варіант 13 — Grid + Flex</title>
+  <link rel="stylesheet" href="./styels.css">
+</head>
+
+<body>
+  <div class="layout">
+
+    <header class="top">
+      <p>PRICE ADVISOR</p>
+      <span><strong>CryptoFacts</strong> — ключові поняття та огляди</span>
+    </header>
+
+    <aside class="left navigation">
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Головна</a></li>
+          <li><a class="nav-link" href="about.html">Про сайт</a></li>
+          <li><a class="nav-link" href="gallery.html">Галерея</a></li>
+          <li><a class="nav-link" href="news.html">Новини</a></li>
+          <li><a class="nav-link" href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="center gallery-main">
+      <h1>Криптокарта: натисни на монету</h1>
+      <p>Натисніть на мітки на карті — нижче прокрутиться до короткого опису відповідної криптовалюти.</p>
+
+      <figure style="margin:0 0 12px 0">
+        <img src="./551177595.webp"
+          alt="Ілюстративна карта крипторинку — натисніть на мітки" usemap="#cryptomap"
+          style="max-width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb" width="800" height="800">
+        <figcaption style="font-size:0.9rem;color:#4b5563;margin-top:6px">
+          Карта умовна: мітки позначають популярні монети (заміниш зображення на свою інфографіку за потреби).
+        </figcaption>
+      </figure>
+
+      <map name="cryptomap">
+        <area shape="circle" coords="400,260,55" href="#btc" alt="Bitcoin (BTC)" title="Bitcoin (BTC)">
+        <area shape="circle" coords="260,420,50" href="#eth" alt="Ethereum (ETH)" title="Ethereum (ETH)">
+        <area shape="rect" coords="520,420,640,500" href="#sol" alt="Solana (SOL)" title="Solana (SOL)">
+        <area shape="circle" coords="570,230,45" href="#bnb" alt="BNB" title="BNB">
+        <area shape="circle" coords="360,560,45" href="#ada" alt="Cardano (ADA)" title="Cardano (ADA)">
+        <area shape="rect" coords="150,250,230,320" href="#dot" alt="Polkadot (DOT)" title="Polkadot (DOT)">
+      </map>
+
+      <section id="btc">
+        <h2>Bitcoin (BTC)</h2>
+        <p>Перша криптовалюта (2009). Обмежена емісія 21&nbsp;млн, халвінг приблизно раз на 4 роки, найвища капіталізація.</p>
+      </section>
+
+      <section id="eth">
+        <h2>Ethereum (ETH)</h2>
+        <p>Платформа смарт-контрактів і dApp. Базис для DeFi, NFT; перехід на Proof-of-Stake зменшив енергоспоживання мережі.</p>
+
+        <h2 id="sol" style="margin-top:1rem">Solana (SOL)</h2>
+        <p>Високопродуктивний ланцюг з низькими комісіями; популярний для високонавантажених dApp та ончейн-ігрових проєктів.</p>
+      </section>
+
+      <section id="bnb">
+        <h2>BNB</h2>
+        <p>Токен екосистеми BNB Chain з широкою підтримкою біржових і DeFi-сервісів; комісії сплачуються у BNB.</p>
+      </section>
+
+      <section id="ada">
+        <h2>Cardano (ADA)</h2>
+        <p>PoS-мережа з академичним підходом до розробки протоколів; акцент на формальній верифікації та масштабуванні.</p>
+
+        <h2 id="dot" style="margin-top:1rem">Polkadot (DOT)</h2>
+        <p>Мультичейн-екосистема з парачейнами; орієнтована на взаємодію різних блокчейнів і гнучке масштабування.</p>
+      </section>
+    </main>
+
+    <aside class="right">
+      <div>
+        <h3>Підказка</h3>
+        <p>Якщо мітки не збігаються після заміни зображення — відредагуй <code>coords</code> у &lt;area&gt; під свої розміри.</p>
+        <hr>
+        <h3>Словничок</h3>
+        <p><strong>DeFi</strong> — децентралізовані фінанси на смарт-контрактах.<br>
+           <strong>DEX</strong> — біржа без посередників (peer-to-peer).<br>
+           <strong>TVL</strong> — сума замкнених активів у протоколах.</p>
+      </div>
+    </aside>
+
+    <section class="bar5">
+      <div>
+        <strong>Безпека:</strong> зберігай seed-фразу офлайн, перевіряй адреси та роби тестові перекази на невеликі суми.
+      </div>
+    </section>
+
+    <footer class="bottom">
+      <p>Free Signals • DYOR</p>
+      <span>© CryptoFacts</span>
+    </footer>
+
+  </div>
+</body>
+
+</html>
